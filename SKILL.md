@@ -86,6 +86,20 @@ Trigger phrases include:
 
 ---
 
+## Author Voice and Harmless Imperfections
+
+Apply only when the user asks for their own voice, supplies a personal style preference, or explicitly asks to retain rough edges. Clean writing is also human; imperfection is not a test of authorship.
+
+- Match genuine writing samples closest to the audience and medium. Preserve natural phrasing, contractions, uneven sentence lengths, and occasional harmless punctuation or grammar slips.
+- When the requested voice warrants it, a rare trivial typo or missing comma may be retained or introduced sparingly. Do not set an error quota, add random errors, repeat a distinctive misspelling mechanically, or imitate speech-to-text corruption indiscriminately.
+- Keep the roughness light in professional correspondence; use clean spelling and clear wording for formal, clinical, scientific, legal, regulatory, and safety-critical communication.
+- Never alter names, dates, numbers, doses, units, citations, code, commands, negation, or factual meaning. Preserve source support and required AI-use disclosures.
+- Do not treat errors as evidence of human authorship or use them to manipulate forensic scores. The goal is fidelity to the requested voice, not concealment.
+
+For Harsha's own writing, use the dedicated `skills/harsha-writing-style/SKILL.md` profile when available. The existing audit and citation-verification rules remain in force.
+
+---
+
 ## Severity Tiers
 
 ### Tier 1: Strong AI Artefacts or High-Risk Signals
